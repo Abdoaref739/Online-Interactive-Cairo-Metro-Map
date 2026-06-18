@@ -1,0 +1,1338 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="444.85526"
+   height="572.29828"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.91 r"
+   version="1.0"
+   sodipodi:docname="Cairo_Metro_map.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape"
+   inkscape:export-filename="C:\Users\gnosis\Documents\wiki\maps\sg\Cairo-MRT.png"
+   inkscape:export-xdpi="436.36365"
+   inkscape:export-ydpi="436.36365">
+  <defs
+     id="defs4">
+    <marker
+       inkscape:stockid="Arrow1Mend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Mend"
+       style="overflow:visible">
+      <path
+         id="path11486"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend"
+       style="overflow:visible">
+      <path
+         id="path11480"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lstart"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lstart"
+       style="overflow:visible">
+      <path
+         id="path11477"
+         d="M 0,0 5,-5 -12.5,0 5,5 0,0 Z"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;marker-start:none"
+         transform="matrix(0.8,0,0,0.8,10,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     gridtolerance="10000"
+     guidetolerance="10"
+     objecttolerance="10"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="3"
+     inkscape:cx="224.52746"
+     inkscape:cy="304.20477"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer2"
+     width="355.5px"
+     height="618.75px"
+     units="in"
+     inkscape:window-width="1895"
+     inkscape:window-height="1017"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     showgrid="false"
+     fit-margin-top="0.2"
+     fit-margin-left="0.2"
+     fit-margin-right="0.2"
+     fit-margin-bottom="0.2"
+     inkscape:window-maximized="0" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="map"
+     style="display:inline"
+     transform="translate(-3.8429508,-4.5058101)">
+    <path
+       style="fill:none;stroke:#c80000;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 244.33858,554.64225 0,-111.10645 c 0,-5.74991 -3.46138,-8.04094 -10.15146,-14.73101 L 167.73699,361.9057 c -5.09834,-5.09834 -7.57188,-6.5858 -7.57188,-15.44124 l 0,-83.07556 c 0,-9.1622 2.20886,-9.37353 10.08943,-17.2541 L 289.39319,126.99615 c 7.64702,-7.64702 9.25704,-8.91443 9.25704,-19.43356 l 0,-59.0235"
+       id="path3265"
+       sodipodi:nodetypes="cccccccccc"
+       inkscape:connector-curvature="0" />
+    <circle
+       style="fill:#c80000;fill-opacity:1;stroke:none"
+       id="path9149"
+       transform="matrix(1.4444444,0,0,1.4444444,68.923554,-42.937119)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="fill:#c80000;fill-opacity:1;stroke:none"
+       id="path9151"
+       transform="matrix(1.4444444,0,0,1.4444444,68.923554,-58.630759)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="fill:#c80000;fill-opacity:1;stroke:none"
+       id="path9153"
+       transform="matrix(1.4444444,0,0,1.4444444,68.903944,-74.32441)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="fill:#c80000;fill-opacity:1;stroke:none"
+       id="path9157"
+       transform="matrix(1.4444444,0,0,1.4444444,68.903944,-121.71171)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path9181"
+       transform="matrix(1.4444444,0,0,1.4444444,96.286539,-121.8067)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8.92953014px;font-family:Batang;text-align:center;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="270.5885"
+       y="557.53687"
+       id="text10348"><tspan
+         sodipodi:role="line"
+         x="270.5885"
+         y="557.53687"
+         style="font-weight:bold;font-family:'Bitstream Vera Sans';text-align:center;text-anchor:middle"
+         id="tspan10356">Helwan</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:italic;font-weight:normal;font-size:8.92953014px;font-family:Batang;display:inline;fill:#800000;fill-opacity:1;stroke:none"
+       x="409.46869"
+       y="125.43741"
+       id="text11542"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         x="409.46869"
+         y="125.43741"
+         style="font-style:italic;font-weight:normal;font-family:'Bitstream Vera Sans';fill:#800000"
+         id="tspan11544">Line 1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:13.72320652px;font-family:Batang;text-align:center;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="74.442116"
+       y="533.66675"
+       id="text11556"><tspan
+         sodipodi:role="line"
+         x="74.442116"
+         y="533.66675"
+         style="font-weight:bold;font-family:'Bitstream Vera Sans';text-align:center;text-anchor:middle"
+         id="tspan11558">Cairo Metro</tspan></text>
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7253"
+       transform="matrix(1.4444444,0,0,1.4444444,152.91836,164.80518)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7255"
+       transform="matrix(1.4444444,0,0,1.4444444,152.91836,149.11154)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7257"
+       transform="matrix(1.4444444,0,0,1.4444444,152.91836,133.41789)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7259"
+       transform="matrix(1.4444444,0,0,1.4444444,152.91836,117.72424)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7261"
+       transform="matrix(1.4444444,0,0,1.4444444,152.91836,102.03059)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7263"
+       transform="matrix(1.4444444,0,0,1.4444444,152.91836,86.336944)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7265"
+       transform="matrix(1.4444444,0,0,1.4444444,152.91836,70.643294)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7267"
+       transform="matrix(1.4444444,0,0,1.4444444,152.91836,54.643912)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7271"
+       transform="matrix(-1.0213764,1.0213764,-1.0213764,-1.0213764,507.83615,573.23504)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7273"
+       transform="matrix(-1.0213764,1.0213764,-1.0213764,-1.0213764,518.93324,584.33213)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7275"
+       transform="matrix(-1.0213764,1.0213764,-1.0213764,-1.0213764,530.03033,595.42921)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7277"
+       transform="matrix(-1.0213764,1.0213764,-1.0213764,-1.0213764,541.12741,606.5263)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7279"
+       transform="matrix(-1.0213764,1.0213764,-1.0213764,-1.0213764,552.2245,617.62339)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7281"
+       transform="matrix(-1.0213764,1.0213764,-1.0213764,-1.0213764,563.32158,628.72047)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7283"
+       transform="matrix(-1.0213764,1.0213764,-1.0213764,-1.0213764,574.41867,639.81756)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="251.99657"
+       y="447.02905"
+       id="text7285"><tspan
+         sodipodi:role="line"
+         id="tspan7287"
+         x="251.99657"
+         y="447.02905"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Kozzika</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="252.80516"
+       y="462.77365"
+       id="text7289"><tspan
+         sodipodi:role="line"
+         id="tspan7291"
+         x="252.80516"
+         y="462.77365"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Tora el-Asmant</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="251.99657"
+       y="478.51828"
+       id="text7293"><tspan
+         sodipodi:role="line"
+         id="tspan7295"
+         x="251.99657"
+         y="478.51828"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">El-Maasara</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="251.99657"
+       y="493.48749"
+       id="text7297"><tspan
+         sodipodi:role="line"
+         id="tspan7299"
+         x="251.99657"
+         y="493.48749"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Hadayeq Helwan</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="252.71922"
+       y="541.4967"
+       id="text7301"><tspan
+         sodipodi:role="line"
+         id="tspan7303"
+         x="252.71922"
+         y="541.4967"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Ain Helwan</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="251.99657"
+       y="524.97668"
+       id="text7305"><tspan
+         sodipodi:role="line"
+         id="tspan7307"
+         x="251.99657"
+         y="524.97668"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Helwan University</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="252.5161"
+       y="510.00748"
+       id="text7309"><tspan
+         sodipodi:role="line"
+         id="tspan7311"
+         x="252.5161"
+         y="510.00748"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Wadi Hof</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="-184.55969"
+       y="393.70239"
+       id="text7325"
+       transform="matrix(0.7071068,-0.7071068,0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan7327"
+         x="-184.55969"
+         y="393.70239"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">El-Zahraa</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="-197.70032"
+       y="409.35535"
+       id="text7329"
+       transform="matrix(0.7071068,-0.7071068,0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan7331"
+         x="-197.70032"
+         y="409.35535"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Dar el-Salam</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="-213.12221"
+       y="424.23285"
+       id="text7333"
+       transform="matrix(0.7071068,-0.7071068,0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan7335"
+         x="-213.12221"
+         y="424.23285"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Hadayeq el-Madi</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="-169.80969"
+       y="440.66116"
+       id="text7337"
+       transform="matrix(0.7071068,-0.7071068,0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan7339"
+         x="-169.80969"
+         y="440.66116"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Maadi</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="-198.96985"
+       y="471.96701"
+       id="text7345"
+       transform="matrix(0.7071068,-0.7071068,0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan7347"
+         x="-198.96985"
+         y="471.96701"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Tora el-Balad</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="-215.04408"
+       y="456.31409"
+       id="text7349"
+       transform="matrix(0.7071068,-0.7071068,0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan7351"
+         x="-215.04408"
+         y="456.31409"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Sakanat el-Maadi</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="-186.98938"
+       y="377.27408"
+       id="text7357"
+       transform="matrix(0.7071068,-0.7071068,0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan7359"
+         x="-186.98938"
+         y="377.27408"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Mar Girgis</tspan></text>
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7367"
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,12.366884,533.56198)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7369"
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,1.2698044,544.65907)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7377"
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,-39.118546,585.04741)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7387"
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,67.719584,477.93309)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7389"
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,56.622504,489.03018)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7391"
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,45.525414,500.12726)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7393"
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,34.428324,511.22435)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7395"
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,23.331244,522.32143)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7401"
+       transform="matrix(-1.4444444,0,0,-1.4444444,390.2522,468.85652)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7403"
+       transform="matrix(-1.4444444,0,0,-1.4444444,390.25219,484.55016)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7405"
+       transform="matrix(-1.4444444,0,0,-1.4444444,390.25219,500.24382)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path7407"
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,79.045394,466.75934)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <path
+       style="display:inline;fill:none;stroke:#ff6600;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 188.68429,102.94039 -0.68953,180.69724 c 0.68953,10.92402 -9.85465,15.44124 -17.25109,15.44124 l -60.63246,0 c -8.80195,0 -15.770921,2.97229 -15.770921,13.77093 l 0,98.98837"
+       id="path7411"
+       sodipodi:nodetypes="cccccc"
+       inkscape:connector-curvature="0" />
+    <circle
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.38461542;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path7197"
+       transform="matrix(1.4444444,0,0,1.4444444,68.903944,-90.08957)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8384"
+       transform="matrix(1.4444444,0,0,1.4444444,85.372669,-90.60328)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path8387"
+       transform="matrix(-1.4444444,0,0,-1.4444444,389.73324,438.08084)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#c80000;fill-opacity:1;stroke:none"
+       id="path8389"
+       transform="matrix(-1.4444444,0,0,-1.4444444,389.73323,453.77448)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8391"
+       transform="matrix(1.4444444,0,0,1.4444444,96.828259,-190.43075)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8393"
+       transform="matrix(1.4444444,0,0,1.4444444,96.828259,-206.28835)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8395"
+       transform="matrix(1.4444444,0,0,1.4444444,96.828259,-222.37394)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8401"
+       transform="matrix(1.4444444,0,0,1.4444444,96.828259,-238.45947)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8403"
+       transform="matrix(1.4444444,0,0,1.4444444,96.828259,-254.545)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8405"
+       transform="matrix(1.4444444,0,0,1.4444444,96.828259,-270.63059)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8407"
+       transform="matrix(1.4444444,0,0,1.4444444,96.828259,-286.71611)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8409"
+       transform="matrix(0,1.4444444,-1.4444444,0,483.90164,320.47241)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8411"
+       transform="matrix(0,1.4444444,-1.4444444,0,483.90163,225.38627)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8413"
+       transform="matrix(0,1.4444444,-1.4444444,0,500.31535,207.38627)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8415"
+       transform="matrix(0,1.4444444,-1.4444444,0,516.40087,207.38627)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8417"
+       transform="matrix(1.4444444,0,0,1.4444444,3.0857094,6.6351789)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8419"
+       transform="matrix(1.4444444,0,0,1.4444444,3.0857094,-9.2125125)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8421"
+       transform="matrix(1.4444444,0,0,1.4444444,3.0857094,-25.060202)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8423"
+       transform="matrix(1.4444444,0,0,1.4444444,3.0857094,-40.907891)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       id="path8425"
+       transform="matrix(1.4444444,0,0,1.4444444,3.0857094,-56.755571)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:bold;font-size:8.92953014px;font-family:Batang;text-align:center;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="298.0159"
+       y="29.015472"
+       id="text8427"><tspan
+         sodipodi:role="line"
+         x="298.0159"
+         y="29.015472"
+         style="font-weight:bold;font-family:'Bitstream Vera Sans';text-align:center;text-anchor:middle"
+         id="tspan8431">New</tspan><tspan
+         sodipodi:role="line"
+         x="298.0159"
+         y="40.177383"
+         style="font-weight:bold;font-family:'Bitstream Vera Sans';text-align:center;text-anchor:middle"
+         id="tspan8435">El-Marg</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8.92953014px;font-family:Batang;text-align:center;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="60.636662"
+       y="413.53482"
+       id="text8437"><tspan
+         sodipodi:role="line"
+         x="60.636662"
+         y="413.53482"
+         style="font-weight:bold;font-family:'Bitstream Vera Sans';text-align:center;text-anchor:middle"
+         id="tspan8439">El Mounib</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="21.393732"
+       y="334.5162"
+       id="text8441"><tspan
+         sodipodi:role="line"
+         id="tspan8443"
+         x="21.393732"
+         y="334.5162"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Cairo University</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="62.698414"
+       y="349.48541"
+       id="text8445"><tspan
+         sodipodi:role="line"
+         id="tspan8447"
+         x="62.698414"
+         y="349.48541"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Faisal</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="34.964046"
+       y="397.49466"
+       id="text8449"><tspan
+         sodipodi:role="line"
+         id="tspan8451"
+         x="34.964046"
+         y="397.49466"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Sakiat Mekki</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="32.440609"
+       y="380.97464"
+       id="text8453"><tspan
+         sodipodi:role="line"
+         id="tspan8455"
+         x="32.440609"
+         y="380.97464"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Giza Suburbs</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="68.182785"
+       y="366.0054"
+       id="text8457"><tspan
+         sodipodi:role="line"
+         id="tspan8459"
+         x="68.182785"
+         y="366.0054"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Giza</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="260.83124"
+       y="66.427193"
+       id="text8461"><tspan
+         sodipodi:role="line"
+         id="tspan8463"
+         x="260.83124"
+         y="66.427193"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">El-Marg</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="233.39763"
+       y="81.396408"
+       id="text8465"><tspan
+         sodipodi:role="line"
+         id="tspan8467"
+         x="233.39763"
+         y="81.396408"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Ezbet el-Nahkl</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="238.56952"
+       y="112.88564"
+       id="text8469"><tspan
+         sodipodi:role="line"
+         id="tspan8471"
+         x="238.56952"
+         y="112.88564"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">El-Matareyya</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="248.51483"
+       y="97.916397"
+       id="text8473"><tspan
+         sodipodi:role="line"
+         id="tspan8475"
+         x="248.51483"
+         y="97.916397"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Ain Shams</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="302.78439"
+       y="-112.07031"
+       id="text8481"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan8483"
+         x="302.78439"
+         y="-112.07031"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Helmiet el-Zaitoun</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="302.78439"
+       y="-97.33268"
+       id="text8485"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan8487"
+         x="302.78439"
+         y="-97.33268"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Hadayeq el-Zaitoun</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="303.04221"
+       y="-81.819557"
+       id="text8489"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan8491"
+         x="303.04221"
+         y="-81.819557"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Saray el-Qobba</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="302.78439"
+       y="-65.990082"
+       id="text8493"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan8495"
+         x="302.78439"
+         y="-65.990082"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Hammamat el-Qobba</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="302.78439"
+       y="-18.991922"
+       id="text8497"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan8499"
+         x="302.78439"
+         y="-18.991922"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">El-Demerdash</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="302.78439"
+       y="-34.505024"
+       id="text8501"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan8503"
+         x="302.78439"
+         y="-34.505024"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Manshiet el-Sadr</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="302.78439"
+       y="-50.477058"
+       id="text8505"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan8507"
+         x="302.78439"
+         y="-50.477058"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Kobri el-Qobba</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="303.12033"
+       y="-3.4788809"
+       id="text8513"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan8515"
+         x="303.12033"
+         y="-3.4788809"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Ghamra</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="193.36734"
+       y="260.56647"
+       id="text8517"><tspan
+         sodipodi:role="line"
+         id="tspan8519"
+         x="193.36734"
+         y="260.56647"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Ataba</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="185.95552"
+       y="302.93628"
+       id="text8521"><tspan
+         sodipodi:role="line"
+         id="tspan8523"
+         x="185.95552"
+         y="302.93628"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Naguib</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="267.05853"
+       y="79.85022"
+       id="text9494"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan9496"
+         x="267.05853"
+         y="79.85022"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Nasser</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="267.67389"
+       y="62.922203"
+       id="text9498"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan9500"
+         x="267.67389"
+         y="62.922203"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Orabi</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="131.48427"
+       y="223.70198"
+       id="text9502"><tspan
+         sodipodi:role="line"
+         id="tspan9504"
+         x="131.48427"
+         y="223.70198"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Al Shohadaa</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8.92953014px;font-family:Batang;text-align:center;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="162.67325"
+       y="106.01557"
+       id="text9506"><tspan
+         sodipodi:role="line"
+         x="162.67325"
+         y="106.01557"
+         style="font-weight:bold;font-family:'Bitstream Vera Sans';text-align:center;text-anchor:middle"
+         id="tspan9508">Shobra</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="121.85258"
+       y="121.71661"
+       id="text9510"><tspan
+         sodipodi:role="line"
+         id="tspan9512"
+         x="121.85258"
+         y="121.71661"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Koliet el-Zeraa</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="146.62991"
+       y="137.76419"
+       id="text9514"><tspan
+         sodipodi:role="line"
+         id="tspan9516"
+         x="146.62991"
+         y="137.76419"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Mezallat</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="138.7354"
+       y="153.03633"
+       id="text9518"><tspan
+         sodipodi:role="line"
+         id="tspan9520"
+         x="138.7354"
+         y="153.03633"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Khalafawy</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="147.32133"
+       y="201.83138"
+       id="text9522"><tspan
+         sodipodi:role="line"
+         id="tspan9524"
+         x="147.32133"
+         y="201.83138"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Massara</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="124.77055"
+       y="185.1315"
+       id="text9526"><tspan
+         sodipodi:role="line"
+         id="tspan9528"
+         x="124.77055"
+         y="185.1315"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Road el-Farag</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="125.58696"
+       y="169.85931"
+       id="text9530"><tspan
+         sodipodi:role="line"
+         id="tspan9532"
+         x="125.58696"
+         y="169.85931"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Sainte Teresa</tspan></text>
+    <circle
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.38461542;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path10186"
+       transform="matrix(1.4444444,0,0,1.4444444,96.654819,-160.29394)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="52.217949"
+       y="319.78189"
+       id="text11684"><tspan
+         sodipodi:role="line"
+         id="tspan11686"
+         x="52.217949"
+         y="319.78189"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Bohooth</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="259.93048"
+       y="136.25551"
+       id="text11688"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan11690"
+         x="259.93048"
+         y="136.25551"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Dokki</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;text-align:center;text-anchor:middle;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="318.55417"
+       y="132.38123"
+       id="text11692"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan11694"
+         x="318.55417"
+         y="132.38123"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans';text-align:center;text-anchor:middle">Gezira</tspan><tspan
+         sodipodi:role="line"
+         x="318.55417"
+         y="142.38123"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans';text-align:center;text-anchor:middle"
+         id="tspan13682">(Opera)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:italic;font-weight:normal;font-size:8.92953014px;font-family:Batang;display:inline;fill:#ff6600;fill-opacity:1;stroke:none"
+       x="115.26395"
+       y="-197.42776"
+       id="text11716"
+       transform="matrix(0,1,-1,0,0,0)"><tspan
+         sodipodi:role="line"
+         x="115.26395"
+         y="-197.42776"
+         style="font-style:italic;font-weight:normal;font-family:'Bitstream Vera Sans';fill:#ff6600"
+         id="tspan11718">Line 2</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:italic;font-weight:normal;font-size:8.92953014px;font-family:Batang;display:inline;fill:#00ff00;fill-opacity:1;stroke:none"
+       x="286.61066"
+       y="258.54852"
+       id="text11720"><tspan
+         sodipodi:role="line"
+         x="286.61066"
+         y="258.54852"
+         style="font-style:italic;font-weight:normal;font-family:'Bitstream Vera Sans';fill:#00c800;fill-opacity:1"
+         id="tspan11722">Line 3</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="291.97952"
+       y="100.4809"
+       id="text13664"
+       transform="matrix(0.7071068,0.7071068,-0.7071068,0.7071068,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan13666"
+         x="291.97952"
+         y="100.4809"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Sadat</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="168.30766"
+       y="317.64728"
+       id="text13668"><tspan
+         sodipodi:role="line"
+         id="tspan13670"
+         x="168.30766"
+         y="317.64728"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Saad Zaghloul</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="168.30766"
+       y="332.61649"
+       id="text13672"><tspan
+         sodipodi:role="line"
+         id="tspan13674"
+         x="168.30766"
+         y="332.61649"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">Sayyeda Zeinab</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="168.04985"
+       y="349.13647"
+       id="text13676"><tspan
+         sodipodi:role="line"
+         id="tspan13678"
+         x="168.04985"
+         y="349.13647"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">El-Malek el-Saleh</tspan></text>
+    <path
+       style="fill:none;stroke:#00aa00;stroke-width:5.40331888;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 188.81662,267.10746 219,0"
+       id="path3961"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <circle
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.38461542;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path3987"
+       transform="matrix(1.4444444,0,0,1.4444444,97.037039,-122.45417)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,24.967437,606.96091)"
+       id="path3989"
+       style="display:inline;fill:#00aa00;fill-opacity:1;stroke:none"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       style="display:inline;fill:#00aa00;fill-opacity:1;stroke:none"
+       id="path3991"
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,74.656022,606.96091)"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,97.971431,606.96091)"
+       id="path3993"
+       style="display:inline;fill:#00aa00;fill-opacity:1;stroke:none"
+       inkscape:transform-center-x="84.470594"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <circle
+       transform="matrix(-1.0213764,-1.0213764,1.0213764,-1.0213764,50.958389,606.96091)"
+       id="path3997"
+       style="display:inline;fill:#00aa00;fill-opacity:1;stroke:none"
+       cx="63.286057"
+       cy="269.58652"
+       r="3.1819806" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:64px;line-height:125%;font-family:Arial;-inkscape-font-specification:Arial;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"
+       x="238.12299"
+       y="283.92538"
+       id="text3999"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan4001"
+         x="238.12299"
+         y="283.92538" /></text>
+    <text
+       transform="matrix(0.70710678,0.70710678,-0.70710678,0.70710678,0,0)"
+       id="text4026"
+       y="28.953552"
+       x="364.20142"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       xml:space="preserve"><tspan
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'"
+         y="28.953552"
+         x="364.20142"
+         id="tspan4028"
+         sodipodi:role="line">Bab El Sha'reya</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="382.85007"
+       y="10.304904"
+       id="text4030"
+       transform="matrix(0.70710678,0.70710678,-0.70710678,0.70710678,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan4032"
+         x="382.85007"
+         y="10.304904"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'">El Geish</tspan></text>
+    <text
+       transform="matrix(0.70710678,0.70710678,-0.70710678,0.70710678,0,0)"
+       id="text4034"
+       y="-6.7221231"
+       x="399.87711"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       xml:space="preserve"><tspan
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans'"
+         y="-6.7221231"
+         x="399.87711"
+         id="tspan4036"
+         sodipodi:role="line">Abdo Pasha</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="416.90414"
+       y="-23.749149"
+       id="text4038"
+       transform="matrix(0.70710678,0.70710678,-0.70710678,0.70710678,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan4040"
+         x="416.90414"
+         y="-23.749149"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Vera Sans Bold'">Abbasiya</tspan></text>
+    <circle
+       r="4.5961938"
+       cy="46.457901"
+       cx="-424.01459"
+       transform="matrix(-0.70710678,-0.70710678,0.70710678,-0.70710678,0,0)"
+       id="path3989-6"
+       style="display:inline;fill:#00aa00;fill-opacity:1;stroke:none" />
+    <circle
+       r="4.5961938"
+       cy="81.59304"
+       cx="-459.14972"
+       style="display:inline;fill:#00aa00;fill-opacity:1;stroke:none"
+       id="path3991-7"
+       transform="matrix(-0.70710678,-0.70710678,0.70710678,-0.70710678,0,0)" />
+    <circle
+       r="4.5961938"
+       cy="98.079521"
+       cx="-475.6362"
+       transform="matrix(-0.70710678,-0.70710678,0.70710678,-0.70710678,0,0)"
+       id="path3993-5"
+       style="display:inline;fill:#00aa00;fill-opacity:1;stroke:none"
+       inkscape:transform-center-x="84.470594" />
+    <circle
+       r="4.5961938"
+       cy="64.836281"
+       cx="-442.39297"
+       transform="matrix(-0.70710678,-0.70710678,0.70710678,-0.70710678,0,0)"
+       id="path3997-3"
+       style="display:inline;fill:#00aa00;fill-opacity:1;stroke:none" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="433.01114"
+       y="-41.082592"
+       id="text4038-5"
+       transform="matrix(0.70710678,0.70710678,-0.70710678,0.70710678,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan4040-6"
+         x="433.01114"
+         y="-41.082592"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Vera Sans Bold'">Cairo Fair Zone</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="453.0426"
+       y="-59.705021"
+       id="text4038-5-2"
+       transform="matrix(0.70710678,0.70710678,-0.70710678,0.70710678,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan4040-6-9"
+         x="453.0426"
+         y="-59.705021"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Vera Sans Bold'">Stadium</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="467.94083"
+       y="-74.525948"
+       id="text4038-5-2-1"
+       transform="matrix(0.70710678,0.70710678,-0.70710678,0.70710678,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan4040-6-9-2"
+         x="467.94083"
+         y="-74.525948"
+         style="font-weight:normal;font-size:8px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Vera Sans Bold'">Koleyet El-Banat</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;font-family:Batang;display:inline;fill:#000000;fill-opacity:1;stroke:none"
+       x="485.14709"
+       y="-91.732216"
+       id="text4038-5-2-7"
+       transform="matrix(0.70710678,0.70710678,-0.70710678,0.70710678,0,0)"><tspan
+         sodipodi:role="line"
+         id="tspan4040-6-9-0"
+         x="485.14709"
+         y="-91.732216"
+         style="font-weight:bold;font-size:8px;font-family:'Bitstream Vera Sans';-inkscape-font-specification:'Bitstream Vera Sans Bold'">Al-Ahram</tspan></text>
+  </g>
+</svg>
